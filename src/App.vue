@@ -1,5 +1,6 @@
 <template>
   <div class="container">
+    
   <nav>
     <router-link to="/">เพิ่มข้อมูลสินค้า</router-link> |
     <router-link to="/show_data">แสดงข้อมูล</router-link>
@@ -14,7 +15,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
  
-  color: #2c3e50;
+  color: #b074e7;
 }
 
 nav {
@@ -23,7 +24,7 @@ nav {
 
 nav a {
   font-weight: bold;
-  color: #2c3e50;
+  color: #82ecdb;
 }
 
 nav a.router-link-exact-active {
